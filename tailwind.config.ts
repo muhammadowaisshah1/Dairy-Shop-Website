@@ -61,7 +61,11 @@ export default {
 					'accent-foreground': 'hsl(var(--sidebar-accent-foreground))',
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
-				}
+				},
+				'dairy-green': 'hsl(var(--dairy-green))',
+				'dairy-cream': 'hsl(var(--dairy-cream))',
+				'dairy-light-green': 'hsl(var(--dairy-light-green))',
+				'dairy-mint': 'hsl(var(--dairy-mint))'
 			},
 			borderRadius: {
 				lg: 'var(--radius)',
@@ -86,9 +90,24 @@ export default {
 					}
 				}
 			},
+			backgroundImage: {
+				'gradient-hero': 'var(--gradient-hero)',
+				'gradient-card': 'var(--gradient-card)'
+			},
+			boxShadow: {
+				'dairy': 'var(--shadow-dairy)',
+				'card-dairy': 'var(--shadow-card)'
+			},
 			animation: {
 				'accordion-down': 'accordion-down 0.2s ease-out',
-				'accordion-up': 'accordion-up 0.2s ease-out'
+				'accordion-up': 'accordion-up 0.2s ease-out',
+				'float': 'float 3s ease-in-out infinite'
+			},
+			keyframes: {
+				float: {
+					'0%, 100%': { transform: 'translateY(0px)' },
+					'50%': { transform: 'translateY(-10px)' }
+				}
 			}
 		}
 	},
