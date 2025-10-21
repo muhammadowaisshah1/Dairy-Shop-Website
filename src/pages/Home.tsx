@@ -59,7 +59,7 @@ const Home = () => {
               </Button>
             </Link>
             <Link to="/about">
-              <Button variant="outline" size="lg" className="border-white text-white hover:bg-white hover:text-primary px-8 py-3 text-lg">
+              <Button variant="outline" size="lg" className="border-white text-white  text-primary px-8 py-3 text-lg">
                 Learn More
               </Button>
             </Link>

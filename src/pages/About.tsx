@@ -49,7 +49,7 @@ const About = () => {
                   <h2 className="text-3xl font-bold text-foreground mb-6">Our Story</h2>
                   <div className="space-y-4 text-muted-foreground">
                     <p>
-                      Founded in 1985 by the Sharma family, FreshDairy began as a small local 
+                      Founded in 1985 by the Muhammad Farooque Shah, FreshDairy began as a small local 
                       dairy farm with just a handful of cows and a simple dream: to provide 
                       the community with the freshest, most nutritious dairy products possible.
                     </p>

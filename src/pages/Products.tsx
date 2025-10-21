@@ -10,48 +10,48 @@ const Products = () => {
       id: 'milk',
       name: 'Fresh Milk',
       image: milkImage,
-      basePrice: 25,
+      basePrice: 150, // 1 Liter Milk = Rs.150
       unit: 'liter',
       quantities: [
-        { value: '250ml', price: 15 },
-        { value: '500ml', price: 25 },
-        { value: '1L', price: 50 }
+        { value: '250ml', price: 40 },   // 1/4 Liter
+        { value: '500ml', price: 80 },   // Half Liter
+        { value: '1L', price: 150 }      // 1 Liter
       ]
     },
     {
       id: 'ghee',
       name: 'Desi Ghee',
       image: gheeImage,
-      basePrice: 150,
+      basePrice: 2200, // 1kg Ghee = Rs.2200
       unit: 'kg',
       quantities: [
-        { value: '250g', price: 150 },
-        { value: '500g', price: 280 },
-        { value: '1kg', price: 550 }
+        { value: '250g', price: 550 },
+        { value: '500g', price: 1100 },
+        { value: '1kg', price: 2200 }
       ]
     },
     {
       id: 'dahi',
       name: 'Fresh Dahi (Yogurt)',
       image: dahiImage,
-      basePrice: 30,
+      basePrice: 180, // 1kg Dahi = Rs.180
       unit: 'kg',
       quantities: [
-        { value: '250g', price: 30 },
-        { value: '500g', price: 55 },
-        { value: '1kg', price: 100 }
+        { value: '250g', price: 50 },
+        { value: '500g', price: 90 },
+        { value: '1kg', price: 180 }
       ]
     },
     {
       id: 'butter',
       name: 'Makhan (Butter)',
       image: butterImage,
-      basePrice: 80,
+      basePrice: 1200, // 1kg Butter = Rs.1200
       unit: 'kg',
       quantities: [
-        { value: '250g', price: 80 },
-        { value: '500g', price: 150 },
-        { value: '1kg', price: 280 }
+        { value: '250g', price: 300 },
+        { value: '500g', price: 600 },
+        { value: '1kg', price: 1200 }
       ]
     }
   ];

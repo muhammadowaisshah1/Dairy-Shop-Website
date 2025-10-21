@@ -67,7 +67,7 @@ const ProductCard = ({ id, name, image, basePrice, unit, quantities }: ProductCa
                 <SelectContent>
                   {quantities.map((q) => (
                     <SelectItem key={q.value} value={q.value}>
-                      {q.value} - ₹{q.price}/{unit}
+                      {q.value} - Rs.{q.price}/{unit}
                     </SelectItem>
                   ))}
                 </SelectContent>
@@ -92,10 +92,10 @@ const ProductCard = ({ id, name, image, basePrice, unit, quantities }: ProductCa
 
             <div className="flex items-center justify-between pt-2">
               <div className="text-2xl font-bold text-primary">
-                ₹{currentPrice * selectedAmount}
+                Rs.{currentPrice * selectedAmount}
               </div>
               <div className="text-sm text-muted-foreground">
-                ₹{currentPrice}/{unit}
+                Rs.{currentPrice}/{unit}
               </div>
             </div>
           </div>

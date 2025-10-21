@@ -89,7 +89,7 @@ const Checkout = () => {
                       </p>
                     </div>
                     <div className="text-right">
-                      <div className="font-medium">₹{item.price * item.selectedQuantity}</div>
+                      <div className="font-medium">Rs.{item.price * item.selectedQuantity}</div>
                     </div>
                   </div>
                 ))}
@@ -98,7 +98,7 @@ const Checkout = () => {
                 
                 <div className="flex justify-between items-center text-lg font-bold">
                   <span>Total:</span>
-                  <span className="text-primary">₹{state.total}</span>
+                  <span className="text-primary">Rs.{state.total}</span>
                 </div>
                 
                 <div className="bg-dairy-mint p-3 rounded-lg">
@@ -182,7 +182,7 @@ const Checkout = () => {
                   type="submit" 
                   className="w-full bg-primary hover:bg-primary/90 text-primary-foreground mt-6"
                 >
-                  Place Order (₹{state.total})
+                  Place Order (Rs.{state.total})
                 </Button>
               </form>
             </CardContent>

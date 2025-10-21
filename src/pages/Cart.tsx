@@ -49,7 +49,7 @@ const Cart = () => {
                     <div className="flex-1">
                       <h3 className="text-lg font-semibold">{item.name}</h3>
                       <p className="text-sm text-muted-foreground">
-                        {item.quantity} - ₹{item.price}/{item.unit}
+                        {item.quantity} - Rs.{item.price}/{item.unit}
                       </p>
                       
                       <div className="flex items-center space-x-2 mt-2">
@@ -83,7 +83,7 @@ const Cart = () => {
                     
                     <div className="text-right">
                       <div className="text-xl font-bold text-primary">
-                        ₹{item.price * item.selectedQuantity}
+                        Rs.{item.price * item.selectedQuantity}
                       </div>
                     </div>
                   </div>
@@ -101,7 +101,7 @@ const Cart = () => {
                 <div className="space-y-2 mb-4">
                   <div className="flex justify-between">
                     <span>Subtotal:</span>
-                    <span>₹{state.total}</span>
+                    <span>Rs.{state.total}</span>
                   </div>
                   <div className="flex justify-between">
                     <span>Delivery:</span>
@@ -110,7 +110,7 @@ const Cart = () => {
                   <hr className="my-2" />
                   <div className="flex justify-between text-lg font-bold">
                     <span>Total:</span>
-                    <span className="text-primary">₹{state.total}</span>
+                    <span className="text-primary">Rs.{state.total}</span>
                   </div>
                 </div>
 

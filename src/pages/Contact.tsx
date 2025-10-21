@@ -52,22 +52,22 @@ const Contact = () => {
     {
       icon: <MapPin className="h-6 w-6 text-primary" />,
       title: "Our Location",
-      details: ["123 Farm Road", "Green Valley, State 12345"]
+      details: ["Gulshane Hamid Ali", "Colony, near Tandoyouuf road Hyderabad"]
     },
     {
       icon: <Phone className="h-6 w-6 text-primary" />,
       title: "Phone Number",
-      details: ["+91 98765 43210", "+91 98765 43211"]
+      details: ["+92 3123073803", "+92 3222191822"]
     },
     {
       icon: <Mail className="h-6 w-6 text-primary" />,
       title: "Email Address",
-      details: ["hello@freshdairy.com", "support@freshdairy.com"]
+      details: ["syedowaishahshah@gmail.com", "syedowaishah1010@gmail.com"]
     },
     {
       icon: <Clock className="h-6 w-6 text-primary" />,
       title: "Business Hours",
-      details: ["Mon - Sat: 6:00 AM - 10:00 PM", "Sunday: 7:00 AM - 9:00 PM"]
+      details: ["Mon - Sunday: 6:00 AM - 1:00 AM", "Fiday: 6:00 AM - 10:00 PM"]
     }
   ];
 
